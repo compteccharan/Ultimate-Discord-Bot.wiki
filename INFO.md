@@ -164,25 +164,6 @@ What each option affects can be seen here in further detail:
 | !add-role                  | Adds a specific role to a specified user.                                      | !add-role @johndoe admin             |
 | !remove-role               | Removes a specific role from a specified user.                                 | !remove-role @johndoe admin          |
 
-## Resources
-
-[Getting a YouTube API key](https://developers.google.com/youtube/v3/getting-started)
-
-[Getting a Tenor API key](https://tenor.com/developer/keyregistration)
-
-[Getting a NewsAPI API key](https://newsapi.org/)
-
-[Getting a Genius API key](https://genius.com/api-clients/new)
-
-[Getting a Twitch API key](https://github.com/Bacon-Fixation/Master-Bot/wiki/Getting-Your-Twitch-API-Info)
-
-[Getting a rawg API key](https://rawg.io/apidocs)
-
-[Installing Node.js on Debian](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-debian-9)
-
-[Installing Node.js on Windows](https://treehouse.github.io/installation-guides/windows/node-windows.html)
-
-[Installing on a Raspberry Pi](https://github.com/galnir/Master-Bot/wiki/Running-the-bot-on-a-Raspberry-Pi)
 
 ## Contributing
 
